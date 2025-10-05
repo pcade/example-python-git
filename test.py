@@ -47,6 +47,13 @@ def my_first_function():
 
 
 print(my_first_function())
-
-
+def test():
+    for i in range(10):
+        if i != 7:
+            print(i)
+test()
 print('hello world')
+
+создать 5 папок с нумерацие 1,2,3,4,5 в каждой из папок лежит файл 1.log и в каждом из этих файлов лежит название дериктории 1-1,2-2,3-4,5-6,
+сделать с помощью 2х функций
+ossystem
